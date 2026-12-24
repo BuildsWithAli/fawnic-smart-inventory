@@ -78,9 +78,14 @@ export function LoginPage() {
           </form>
         </div>
 
-        <p className="mt-5 text-center text-xs text-muted">
-          Account Password: owner / manager / support — password: Owner@12345 / Manager@12345/ Support@12345
-        </p>
+        <div className="mt-5 rounded-xl border border-border bg-surface p-3.5 text-xs text-muted shadow-sm">
+          <p className="mb-2 font-medium text-ink">Demo Login Credentials (Username / Password):</p>
+          <div className="space-y-1 font-mono">
+            <p><span className="font-sans font-medium text-ink">Owner:</span> owner / Owner@12345</p>
+            <p><span className="font-sans font-medium text-ink">Manager:</span> manager / Manager@12345</p>
+            <p><span className="font-sans font-medium text-ink">Support:</span> support / Support@12345</p>
+          </div>
+        </div>
       </div>
     </div>
   );
