@@ -79,7 +79,7 @@ export function LoginPage() {
         </div>
 
         <p className="mt-5 text-center text-xs text-muted">
-          Demo accounts: owner / manager / support — password pattern Role@12345
+          Account Password: owner / manager / support — password: Owner@12345 / Manager@12345/ Support@12345
         </p>
       </div>
     </div>
